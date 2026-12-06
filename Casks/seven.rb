@@ -1,6 +1,6 @@
 cask "seven" do
-  version "0.18.0"
-  sha256 "008eeed05ccd8be915c7d22f4a645d1e8829c35e413627f6f4bb8ddbc8951ca9"
+  version "0.18.1"
+  sha256 "0db2b5ccec3b31b9a69c80aa59f25cd89ce5a62ec7d0fcdb84c275be49c54813"
 
   url "https://github.com/crismakes/Seven/releases/download/v#{version}/Seven-#{version}.dmg"
   name "Seven"
