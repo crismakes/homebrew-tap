@@ -1,9 +1,9 @@
 cask "seven" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.25.1"
-  sha256 arm:   "6e4c6dcd4c6af91cccde6bfbbec0665f299d0954afcf6fa60df1d170a840afc3",
-         intel: "cf4818764406dca73cbd02edc1cfb98df496afd1478a4966aedb17fddf15655e"
+  version "0.26.0"
+  sha256 arm:   "a8b9a317d0c1584755824b73a4d50aa6318851c06ccba56f68d528fc5ac09f0f",
+         intel: "c0118b9b453f0d256bc1fd70d65030d84a1b42891df0974941105055cfda0361"
 
   url "https://github.com/crismakes/Seven/releases/download/v#{version}/Seven-#{version}-#{arch}.dmg"
   name "Seven"
